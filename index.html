@@ -971,10 +971,13 @@ function makePlayer(stage,video,hasAudio){
       },2100);
     }
   }
+  function mediaURL(quality){
+    return 'media/'+id+'-'+quality+'.mp4'+(id==='film'?'?v=88':'');
+  }
   function load(){
     if(!id||video.getAttribute('src'))return;
     tier=tier||mediaTier(video);
-    video.src='media/'+id+'-'+tier+'.mp4';
+    video.src=mediaURL(tier);
   }
   function playback(){
     const turn=++lastKey;
@@ -1001,7 +1004,7 @@ function makePlayer(stage,video,hasAudio){
     tier=null;
     attempt=0;
     retry.hidden=true;
-    save.href='media/'+id+'-full.mp4';
+    save.href=mediaURL('full');
     save.download=hasAudio?'DC-SLAM.mp4':'DC-SLAM-'+id+'.mp4';
     stage.classList.remove('started');
     loading.dismiss();
@@ -1142,7 +1145,7 @@ function makeMovies(){
   buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
   demo.video.addEventListener('ended',()=>select(selected+1,true));
   select(0,autoPlay);
-  film.setSource('film',86,autoPlay);
+  film.setSource('film',88,autoPlay);
   return {film,demo,next:step=>select(selected+step),sync(){metadata();film.sync();demo.sync();}};
 }
 
