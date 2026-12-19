@@ -582,7 +582,7 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
       <a class="brand" href="#home">
         <picture>
           <source media="(max-width:500px)" srcset="assets/owl.svg" width="32" height="32">
-          <img src="assets/depthcore-dark.svg" width="888" height="184" alt="DepthCore">
+          <img src="assets/depthcore-dark.svg?v=serif2" width="888" height="184" alt="DepthCore">
         </picture>
         <span class="product">DC-SLAM</span>
       </a>
@@ -741,7 +741,7 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
       </a>
     </div>
     <a class="word" href="#home">
-      <img src="assets/depthcore-dark.svg" width="888" height="184" alt="DepthCore">
+      <img src="assets/depthcore-dark.svg?v=serif2" width="888" height="184" alt="DepthCore">
     </a>
     <div>
       <a href="https://lamaria.ethz.ch/slam_datasets" target="_blank" rel="noopener">LaMAria</a>
@@ -981,7 +981,7 @@ function makePlayer(stage,video,hasAudio){
     }
   }
   function mediaURL(quality){
-    return 'media/'+id+'-'+quality+'.mp4'+(id==='film'?'?v=serif1':'');
+    return 'media/'+id+'-'+quality+'.mp4'+(id==='film'?'?v=serif2':'');
   }
   function load(){
     if(!id||video.getAttribute('src'))return;
