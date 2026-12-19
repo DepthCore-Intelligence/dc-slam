@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#080808">
   <meta name="description" content="DC-SLAM by DepthCore. LaMAria monocular results, point clouds and interactive trajectories in Zürich.">
   <title>DC-SLAM · DepthCore</title>
-  <link rel="icon" type="image/svg+xml" href="media/depthcore-logo.svg">
-  <link rel="apple-touch-icon" href="assets/touch.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/touch.png">
   <link rel="canonical" href="https://depthcore-intelligence.github.io/dc-slam/">
   <meta property="og:title" content="DC-SLAM · DepthCore">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="LaMAria 单目榜五项第一 · DC-SLAM 点云、实景输入与交互式轨迹对比">
+  <meta property="og:description" content="First in all five LaMAria monocular categories · DC-SLAM point clouds, input frames and interactive trajectory comparisons">
   <meta property="og:url" content="https://depthcore-intelligence.github.io/dc-slam/">
   <meta property="og:image" content="https://depthcore-intelligence.github.io/dc-slam/assets/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -579,12 +580,12 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
     <div class="topbar">
       <a class="brand" href="#home"><img src="assets/owl.svg" width="33" height="33" alt=""><span>DepthCore</span><span class="product">DC-SLAM</span></a>
       <nav data-label="页面导航|Page navigation">
-        <a href="#home" data-t="宣传片|Film">宣传片</a>
-        <a href="#leaderboard" data-t="排行榜|Ranking">排行榜</a>
-        <a href="#visuals" data-t="可视化|Scenes">可视化</a>
-        <a href="#compare" data-t="轨迹对比|Compare">轨迹对比</a>
+        <a href="#home" data-t="宣传片|Film">Film</a>
+        <a href="#leaderboard" data-t="排行榜|Ranking">Ranking</a>
+        <a href="#visuals" data-t="可视化|Scenes">Scenes</a>
+        <a href="#compare" data-t="轨迹对比|Compare">Compare</a>
       </nav>
-      <button id="language" aria-label="English">EN</button>
+      <button id="language" lang="zh-CN" aria-label="中文">中</button>
     </div>
   </header>
   <main>
@@ -604,11 +605,11 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
             <use href="#trace-d" class="flare"/><use href="#trace-c" class="spark right"/>
           </svg>
         </div>
-        <button class="retry" hidden data-t="重新播放|Retry playback">重新播放</button>
+        <button class="retry" hidden data-t="重新播放|Retry playback">Retry playback</button>
         <div class="intro">
           <h1>DC-SLAM</h1>
           <a class="rank" href="#leaderboard">
-            <b>#1</b><span data-t="LaMAria 单目榜 · 五项第一|LaMAria monocular · First in all five categories">LaMAria 单目榜 · 五项第一</span>
+            <b>#1</b><span data-t="LaMAria 单目榜 · 五项第一|LaMAria monocular · First in all five categories">LaMAria monocular · First in all five categories</span>
             <svg><use href="#external"/></svg>
           </a>
         </div>
@@ -617,8 +618,8 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
     </section>
     <section id="leaderboard" class="section">
       <div class="heading">
-        <h2 data-t="LaMAria 单目榜|LaMAria Monocular">LaMAria 单目榜</h2>
-        <div class="wins"><strong id="wins-count">5<span>/</span>5</strong><p data-t="单项第一|First-place scores">单项第一</p></div>
+        <h2 data-t="LaMAria 单目榜|LaMAria Monocular">LaMAria Monocular</h2>
+        <div class="wins"><strong id="wins-count">5<span>/</span>5</strong><p data-t="单项第一|First-place scores">First-place scores</p></div>
       </div>
       <div class="ranking-grid">
         <div class="chart-column">
@@ -626,16 +627,16 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
             <div class="switcher" id="metrics" role="group" data-label="榜单指标|Leaderboard metric">
               <button aria-pressed="true">Score</button><button aria-pressed="false">R@5m</button>
             </div>
-            <div class="legend"><span>DC-SLAM</span><span data-t="各项第二名|Runner-up">各项第二名</span></div>
+            <div class="legend"><span>DC-SLAM</span><span data-t="各项第二名|Runner-up">Runner-up</span></div>
           </div>
           <div id="score-chart" role="group" aria-live="polite"></div>
         </div>
         <div class="official">
           <div class="toolbar">
             <a class="link" href="https://lamaria.ethz.ch/leaderboard?in=mono" target="_blank" rel="noopener">
-              <span data-t="LaMAria 官方榜单|Official LaMAria leaderboard">LaMAria 官方榜单</span><svg><use href="#external"/></svg>
+              <span data-t="LaMAria 官方榜单|Official LaMAria leaderboard">Official LaMAria leaderboard</span><svg><use href="#external"/></svg>
             </a>
-            <button class="link" id="enlarge-table"><span data-t="放大查看|Enlarge">放大查看</span><svg><use href="#expand"/></svg></button>
+            <button class="link" id="enlarge-table"><span data-t="放大查看|Enlarge">Enlarge</span><svg><use href="#expand"/></svg></button>
           </div>
           <button id="screenshot" data-label="放大 LaMAria 官方单目榜截图|Enlarge official monocular leaderboard">
             <img data-src="assets/board.webp" decoding="async" alt="LaMAria Monocular · 2026.12.19" width="1796" height="916">
@@ -644,7 +645,7 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
       </div>
       <details class="all-scores">
         <summary>
-          <span data-t="完整排名|Full ranking">完整排名</span><svg><use href="#next"/></svg>
+          <span data-t="完整排名|Full ranking">Full ranking</span><svg><use href="#next"/></svg>
         </summary>
         <div class="table-wrap" tabindex="0" role="region" data-label="LaMAria 单目成绩，点击列名排序|Monocular results, select a heading to sort">
           <table id="board"><thead></thead><tbody></tbody></table>
@@ -656,11 +657,11 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
       <div class="heading">
         <div>
           <p class="kicker">Zürich · LaMAria</p>
-          <h2 data-t="点云与轨迹|Point clouds &amp; trajectories">点云与轨迹</h2>
+          <h2 data-t="点云与轨迹|Point clouds &amp; trajectories">Point clouds &amp; trajectories</h2>
         </div>
         <dl class="stats" id="stats">
-          <div><dt data-t="原始时长|Sequence">原始时长</dt><dd id="duration"></dd></div>
-          <div><dt data-t="帧数|Frames">帧数</dt><dd id="count"></dd></div>
+          <div><dt data-t="原始时长|Sequence">Sequence</dt><dd id="duration"></dd></div>
+          <div><dt data-t="帧数|Frames">Frames</dt><dd id="count"></dd></div>
           <div><dt>ATE RMSE</dt><dd id="error"></dd></div>
         </dl>
       </div>
@@ -674,32 +675,32 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
             <use href="#trace-d" class="flare"/><use href="#trace-c" class="spark right"/>
           </svg>
         </div>
-        <button class="retry" hidden data-t="重新播放|Retry playback">重新播放</button>
+        <button class="retry" hidden data-t="重新播放|Retry playback">Retry playback</button>
           <div class="player" id="demo-controls"></div>
         </div>
         <div id="shots" role="group" data-label="场景选择|Scene selection">
-          <button><img data-src="assets/courtyard.webp" decoding="async" alt=""><span><b data-t="校园中庭|Courtyard">校园中庭</b><small>00:17</small></span></button>
-          <button><img data-src="assets/interior.webp" decoding="async" alt=""><span><b data-t="室内走廊|Interior">室内走廊</b><small>00:17</small></span></button>
-          <button><img data-src="assets/boulevard.webp" decoding="async" alt=""><span><b data-t="林荫街角|Boulevard">林荫街角</b><small>00:24</small></span></button>
-          <button><img data-src="assets/stonecourt.webp" decoding="async" alt=""><span><b data-t="石庭回廊|Stone Court">石庭回廊</b><small>00:24</small></span></button>
+          <button><img data-src="assets/courtyard.webp" decoding="async" alt=""><span><b data-t="校园中庭|Courtyard">Courtyard</b><small>00:17</small></span></button>
+          <button><img data-src="assets/interior.webp" decoding="async" alt=""><span><b data-t="室内走廊|Interior">Interior</b><small>00:17</small></span></button>
+          <button><img data-src="assets/boulevard.webp" decoding="async" alt=""><span><b data-t="林荫街角|Boulevard">Boulevard</b><small>00:24</small></span></button>
+          <button><img data-src="assets/stonecourt.webp" decoding="async" alt=""><span><b data-t="石庭回廊|Stone Court">Stone Court</b><small>00:24</small></span></button>
         </div>
       </div>
     </section>
     <section id="compare" class="section">
       <div class="heading">
         <div>
-          <h2 data-t="轨迹对比|Trajectory comparison">轨迹对比</h2>
+          <h2 data-t="轨迹对比|Trajectory comparison">Trajectory comparison</h2>
         </div>
         <div id="views" class="switcher" role="group" data-label="视图|View">
-          <button id="aerial" aria-pressed="true"><svg><use href="#aerial-icon"/></svg><span data-t="航拍图|Aerial">航拍图</span></button>
-          <button id="spatial" aria-pressed="false"><svg><use href="#cube"/></svg><span data-t="3D 轨迹|3D paths">3D 轨迹</span></button>
+          <button id="aerial" aria-pressed="true"><svg><use href="#aerial-icon"/></svg><span data-t="航拍图|Aerial">Aerial</span></button>
+          <button id="spatial" aria-pressed="false"><svg><use href="#cube"/></svg><span data-t="3D 轨迹|3D paths">3D paths</span></button>
         </div>
       </div>
       <div class="toolbar compare-bar">
         <div id="cases" class="cases" role="group" data-label="对比案例|Comparison cases"></div>
         <div class="key">
           <button id="truth" aria-pressed="true" data-label="显示或隐藏参考轨迹|Show or hide reference"><i></i>GT</button>
-          <span class="other" data-t="对比方法|Other methods">对比方法</span>
+          <span class="other" data-t="对比方法|Other methods">Other methods</span>
           <span class="our">DC-SLAM</span>
         </div>
       </div>
@@ -708,13 +709,13 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
         <div id="inputs" role="group" data-label="实景输入帧|Input frames"></div>
       </div>
       <div id="panels"></div>
-      <button id="retry-route" hidden data-t="重新加载轨迹|Reload trajectories">重新加载轨迹</button>
+      <button id="retry-route" hidden data-t="重新加载轨迹|Reload trajectories">Reload trajectories</button>
       <div class="under compare-under">
-        <div><span data-t="ATE RMSE · 越低越好|ATE RMSE · Lower is better">ATE RMSE · 越低越好</span>
+        <div><span data-t="ATE RMSE · 越低越好|ATE RMSE · Lower is better">ATE RMSE · Lower is better</span>
           <span class="map-credit"> · <a href="https://www.swisstopo.admin.ch/en/orthoimage-swissimage-10" target="_blank" rel="noopener">SWISSIMAGE ©swisstopo</a></span>
         </div>
         <div class="zoom" hidden>
-          <span data-t="拖动旋转 · 同步缩放|Drag to rotate · Synced zoom">拖动旋转 · 同步缩放</span>
+          <span data-t="拖动旋转 · 同步缩放|Drag to rotate · Synced zoom">Drag to rotate · Synced zoom</span>
           <button data-action="out" data-label="缩小|Zoom out"><svg><use href="#minus"/></svg></button>
           <button data-action="in" data-label="放大|Zoom in"><svg><use href="#plus"/></svg></button>
           <button data-action="reset" data-label="复位|Reset"><svg><use href="#reset"/></svg></button>
@@ -724,12 +725,12 @@ footer{padding:0 0 40px;font-size:13px;color:var(--muted);gap:24px;flex-wrap:wra
   </main>
   <footer>
     <div class="team">
-      <h2 data-t="由 DepthCore 深核团队打造|Built by the DepthCore team">由 DepthCore 深核团队打造</h2>
-      <p data-t="更多细节即将公布。|More details coming soon.">更多细节即将公布。</p>
+      <h2 data-t="由 DepthCore 深核团队打造|Built by the DepthCore team">Built by the DepthCore team</h2>
+      <p data-t="更多细节即将公布。|More details coming soon.">More details coming soon.</p>
       <a class="stereo" href="https://lamaria.ethz.ch/leaderboard?challenge=3&amp;in=bino_imu" target="_blank" rel="noopener">
-        <span data-t="DC-SLAM 的姊妹项目|DC-SLAM’s sister project">DC-SLAM 的姊妹项目</span>
+        <span data-t="DC-SLAM 的姊妹项目|DC-SLAM’s sister project">DC-SLAM’s sister project</span>
         <strong>DCA-SLAM</strong>
-        <span data-t="在 LaMAria 双目 + IMU 评测中|earned the highest combined score">在 LaMAria 双目 + IMU 评测中</span><wbr><span data-t="拿下五项总分第一，| across LaMAria’s five stereo + IMU challenges">拿下五项总分第一，</span><wbr><span data-t="长程与低光双双登顶。| and ranked first in both Long and Low light.">长程与低光双双登顶。</span><svg aria-hidden="true"><use href="#external"/></svg>
+        <span data-t="在 LaMAria 双目 + IMU 评测中|earned the highest combined score">earned the highest combined score</span><wbr><span data-t="拿下五项总分第一，| across LaMAria’s five stereo + IMU challenges"> across LaMAria’s five stereo + IMU challenges</span><wbr><span data-t="长程与低光双双登顶。| and ranked first in both Long and Low light."> and ranked first in both Long and Low light.</span><svg aria-hidden="true"><use href="#external"/></svg>
       </a>
     </div>
     <a class="word" href="#home"><img src="assets/owl.svg" width="33" height="33" alt="">DepthCore</a>
@@ -782,7 +783,7 @@ const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 const svg=key=>'<svg aria-hidden="true"><use href="#'+key+'"/></svg>';
 const metric=value=>value.toFixed(2)+' m';
 const timecode=s=>[Math.floor(s/60),Math.floor(s%60)].map(x=>String(x).padStart(2,'0')).join(':');
-let english=false;
+let english=document.documentElement.lang==='en';
 const tr=both=>both.split('|')[english?1:0];
 function label(node,both){
   node.title=tr(both);
@@ -790,6 +791,7 @@ function label(node,both){
 }
 function localize(){
   document.documentElement.lang=english?'en':'zh-CN';
+  $('language').lang=english?'zh-CN':'en';
   $('language').textContent=english?'中':'EN';
   $('language').setAttribute('aria-label',english?'中文':'English');
   document.querySelectorAll('[data-t]').forEach(node=>node.textContent=tr(node.dataset.t));
